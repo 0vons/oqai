@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="logo.png" alt="OQAI Logo" width="120" />
   <h1>OQAI</h1>
   <p><strong>The AI-Powered Code Editor</strong></p>
 
