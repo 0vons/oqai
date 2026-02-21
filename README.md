@@ -10,7 +10,7 @@
 
 ## What is OQAI?
 
-OQAI is a next-generation code editor built on top of VS Code, with AI capabilities built directly into the editor. Chat with your codebase, get intelligent code completions, and ship faster than ever before.
+OQAI is a next-generation code editor, with AI capabilities built directly into the editor. Chat with your codebase, get intelligent code completions, and ship faster than ever before.
 
 ## Getting Started
 
@@ -28,7 +28,6 @@ No installation required — fully portable.
 
 - **AI Chat Panel** — Talk to your codebase directly inside the editor sidebar
 - **Smart Autocomplete** — Context-aware completions powered by AI
-- **VS Code Compatible** — All extensions, themes and keybindings work out of the box
 - **Discord Rich Presence** — Show what you're coding on Discord
 - **Secure Authentication** — Sign in and sync your preferences
 - **Fast & Portable** — No installer needed, runs anywhere
